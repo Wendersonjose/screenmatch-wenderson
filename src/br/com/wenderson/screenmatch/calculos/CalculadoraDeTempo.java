@@ -1,6 +1,16 @@
 package br.com.wenderson.screenmatch.calculos;
 
-public class Calculadora {
 
-    
+import br.com.wenderson.screenmatch.modelos.Titulo;
+
+public class CalculadoraDeTempo {
+    private int tempoTotal =  0;
+
+    public int getTempoTotal() {
+        return this.tempoTotal;
+    }
+
+    public void inclui(Titulo titulo){
+        this.tempoTotal += titulo.getDuracaoEmMinutos();
+    }
 }

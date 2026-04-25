@@ -1,4 +1,7 @@
 package br.com.wenderson.screenmatch.calculos;
 
-public class Classicavel {
+public interface Classificavel {
+
+    int getClassificacao();
+
 }
