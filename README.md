@@ -18,7 +18,7 @@ Praticar conceitos de Programação Orientada a Objetos (POO).
 ## Estrutura do projeto
 - modelos: classes principais (Filme, Série, Episódio)
 - calculos: regras de negócio (tempo, recomendação)
-- Principal: classe de execução
+- br.com.wenderson.screenmatch.principal.Principal: classe de execução
 
 ## Tecnologias
 - Java
